@@ -1,0 +1,1 @@
+// Arquivo desativado para focar no Jarbas Core.

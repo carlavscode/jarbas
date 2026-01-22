@@ -1,0 +1,8 @@
+{
+  "name": "Jarbas AI Assistant",
+  "description": "Professional AI assistant with real-time voice interaction and animated human avatar.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
